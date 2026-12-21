@@ -3,7 +3,7 @@
 **AI Automation & Agentic AI Engineer | Full-Stack Developer**  
 Islamabad, Pakistan
 
-📄 **[View / Download My Resume (PDF)](./portfolio.html)**
+📄 **[View / Download My Resume (PDF)](./index.html)**
 
 ---
 
