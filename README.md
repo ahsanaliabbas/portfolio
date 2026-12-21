@@ -3,7 +3,7 @@
 **AI Automation & Agentic AI Engineer | Full-Stack Developer**  
 Islamabad, Pakistan
 
-📄 **[View / Download My Resume (PDF)](./Ahsan_Ali_Abbas_CV.pdf)**
+📄 **[View / Download My Resume (PDF)](./portfolio.html)**
 
 ---
 
