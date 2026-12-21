@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahsan Ali Abbas — Resume</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --paper: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #0f3d3e;
+      --border: #d1d5db;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.48;
+      font-size: 13.5px;
+      padding: 24px 16px;
+    }
+
+    .toolbar {
+      max-width: 850px;
+      margin: 0 auto 14px auto;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+    }
+
+    .btn:hover {
+      background: #f3f4f6;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      background: var(--accent);
+    }
+
+    .page {
+      max-width: 850px;
+      margin: 0 auto;
+      background: var(--paper);
+      padding: 36px 44px;
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 0.06em;
+      color: var(--text);
+      margin-bottom: 3px;
+    }
+
+    header .headline {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 5px;
+    }
+
+    header .contact {
+      font-size: 12.2px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    header .contact a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    header .contact a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    section {
+      margin-top: 15px;
+    }
+
+    h2 {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 3px;
+      margin-bottom: 8px;
+    }
+
+    p.summary {
+      text-align: justify;
+      color: #1f2937;
+    }
+
+    .skills-list p {
+      margin-bottom: 3px;
+      color: #1f2937;
+    }
+
+    .entry {
+      margin-bottom: 11px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      color: var(--text);
+      font-size: 13.5px;
+    }
+
+    .entry-date {
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    ul {
+      padding-left: 18px;
+      margin-top: 2px;
+    }
+
+    li {
+      margin-bottom: 3px;
+      color: #1f2937;
+    }
+
+    .tech-stack {
+      margin-top: 3px;
+      font-size: 12.6px;
+      color: #1f2937;
+    }
+
+    .coursework {
+      margin-top: 3px;
+      color: #1f2937;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+        font-size: 11.5px;
+      }
+      .toolbar {
+        display: none;
+      }
+      .page {
+        max-width: 100%;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 18px 24px;
+      }
+      a {
+        color: inherit !important;
+        text-decoration: none !important;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 22px 18px;
+      }
+      .entry-header {
+        flex-direction: column;
+        gap: 1px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <!-- <a class="btn" href="./Ahsan_Ali_Abbas_Resume.pdf" download>Download PDF</a> -->
+    <button class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>AHSAN ALI ABBAS</h1>
+      <div class="headline">AI Automation &amp; Agentic AI Engineer &nbsp;|&nbsp; Full-Stack SaaS &amp; MERN/Next.js Developer</div>
+      <div class="contact">
+        Islamabad, Pakistan &nbsp;|&nbsp;
+        <a href="tel:+923465913441">+92 346 5913441</a> &nbsp;|&nbsp;
+        <a href="mailto:ahsanaliabbas.cs.dev@gmail.com">ahsanaliabbas.cs.dev@gmail.com</a> &nbsp;|&nbsp;
+        <a href="https://linkedin.com/in/ahsanaliabbas" target="_blank" rel="noopener">linkedin.com/in/ahsanaliabbas</a> &nbsp;|&nbsp;
+        <a href="https://github.com/ahsanaliabbas" target="_blank" rel="noopener">github.com/ahsanaliabbas</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">
+        Results-driven AI Automation &amp; Agentic AI Engineer and Full-Stack Developer (BS Computer Science, COMSATS University Islamabad, expected 2027). Experienced in designing autonomous AI agents, multi-step workflow automation (n8n, LLM APIs), scalable multi-tenant SaaS platforms (Next.js, React, Node.js), and high-throughput FastAPI microservices. Proven track record in containerized cloud deployments (Docker, Redis, Celery, AWS EC2, CI/CD) and cross-functional engineering leadership.
+      </p>
+    </section>
+
+    <section class="skills-list">
+      <h2>Core Competencies</h2>
+      <p><strong>Languages &amp; Web Foundations:</strong> Python, TypeScript, JavaScript (ES6+), SQL, Java, C++, HTML5, CSS3</p>
+      <p><strong>AI Automation &amp; Agentic Systems:</strong> Agentic AI, Autonomous AI Agents, n8n Workflow Automation, LLM APIs (Groq, Gemini), Prompt Engineering, faster-whisper, Kokoro TTS, Edge-TTS, FFmpeg</p>
+      <p><strong>Frontend &amp; UI Engineering:</strong> Next.js (App Router), React.js, Vite, Tailwind CSS, Framer Motion, Responsive &amp; Multi-Tenant Dashboard Design</p>
+      <p><strong>Backend &amp; Real-Time Architecture:</strong> FastAPI, Node.js, Express.js, RESTful APIs, Socket.io (WebSockets), Celery, Asynchronous Task Queues, JWT/OAuth</p>
+      <p><strong>Databases &amp; Object Storage:</strong> PostgreSQL, MongoDB, Redis, Supabase, Firebase (Firestore), MinIO (S3-Compatible), Azure SQL, Alembic</p>
+      <p><strong>Cloud, DevOps &amp; Quality:</strong> Docker, Docker Compose, AWS EC2, Nginx, Vercel, Git, GitHub, CI/CD Pipelines, Multi-Tenant SaaS, pytest, Vitest</p>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">AI Automation &amp; Agentic AI Engineer (Remote) — VYNC AI</div>
+          <div class="entry-date">Sep 2026 – Present</div>
+        </div>
+        <ul>
+          <li>Designed and deployed autonomous AI agents and multi-step automation workflows using Python, Node.js, n8n, and LLM APIs to streamline content, marketing, and business operations.</li>
+          <li>Built scalable backend orchestration services with FastAPI, Redis, and asynchronous task queues for real-time agent execution and third-party API integrations (social media, email, and CRM platforms).</li>
+          <li>Developed responsive client-facing dashboards using Next.js, React, and TypeScript to monitor agent performance, manage workflows, and deliver multi-tenant AI SaaS solutions.</li>
+          <li>Automated end-to-end media and data processing pipelines integrating LLMs and voice generation, deployed via Docker and AWS EC2.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Full Stack Engineer (Remote) — Terastack Solutions, Austin, TX</div>
+          <div class="entry-date">Nov 2026 – Present</div>
+        </div>
+        <ul>
+          <li>Contribute to end-to-end development of AI-augmented SaaS platforms utilizing Next.js, Node.js, and Python microservices.</li>
+          <li>Collaborate with cross-functional remote engineering teams to deliver scalable, production-grade frontend and backend features in a fast-paced startup environment.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">MERN Stack Developer (Hybrid) — Cluster Tech, Islamabad</div>
+          <div class="entry-date">Jan 2026 – Sep 2026</div>
+        </div>
+        <ul>
+          <li>Designed and shipped production-ready MERN stack web applications featuring modular React architectures and responsive Tailwind CSS interfaces.</li>
+          <li>Engineered secure RESTful APIs, optimized MongoDB and PostgreSQL schemas, and integrated Redis caching to improve backend API throughput.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">MERN Stack Developer (Hybrid) — SYNTAX, Islamabad</div>
+          <div class="entry-date">Jul 2025 – Nov 2025</div>
+        </div>
+        <ul>
+          <li>Developed full-stack web features across Node.js/Express.js backends and React frontends, translating stakeholder requirements into maintainable production code.</li>
+          <li>Built and tested REST API endpoints, implemented authentication flows, and maintained Git branching workflows for collaborative Agile delivery.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">GPON Planner, Co-Lead &amp; QA Intern — Pakistan Telecommunication Company Limited (PTCL), Islamabad</div>
+          <div class="entry-date">Jul 2024 – Sep 2024</div>
+        </div>
+        <ul>
+          <li>Co-led a collaborative planning team supporting nationwide GPON (Flash Fibre) telecommunications infrastructure expansion across multiple cities.</li>
+          <li>Managed quality assurance protocols and technical documentation to uphold network reliability and service delivery standards.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Key Projects</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Clipify — AI-Powered Multi-Tenant Video Platform (Final Year Project)</div>
+          <div class="entry-date">12+ Months</div>
+        </div>
+        <ul>
+          <li>Built an end-to-end agentic AI media pipeline converting a single topic into a published short-form video (scripting, voiceover, stock footage, captions, rendering, and automated social upload).</li>
+          <li>Architected asynchronous background processing with Celery and Redis, deployed via Docker Compose and Nginx on AWS EC2 with MinIO (S3) object storage.</li>
+        </ul>
+        <p class="tech-stack"><strong>Tech Stack:</strong> Python, FastAPI, React, TypeScript, Vite, PostgreSQL, Alembic, Redis, Celery, Docker, Docker Compose, Nginx, AWS EC2, MinIO (S3), FFmpeg, faster-whisper, Kokoro TTS, Edge-TTS, Groq API, Pexels API, YouTube Data API, Facebook API, Google OAuth, Firebase, pytest, Vitest.</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">RefugeeConnect — Settlement &amp; Integration Web Platform (Research Collaboration)</div>
+          <div class="entry-date">4 Months</div>
+        </div>
+        <ul>
+          <li>Collaborated with a University of Surrey graduate researcher across both academic research and full-stack web implementation to facilitate refugee settlement and integration.</li>
+          <li>Engineered real-time encrypted messaging via Socket.io and structured RESTful APIs backed by PostgreSQL and Azure SQL relational storage.</li>
+        </ul>
+        <p class="tech-stack"><strong>Tech Stack:</strong> Node.js, Express.js, JavaScript (ES6+), RESTful APIs, Socket.io (WebSockets), JSON, HTML5, CSS3, PostgreSQL, Azure SQL Database.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Bachelor of Science in Computer Science (BSCS) — COMSATS University Islamabad</div>
+          <div class="entry-date">Expected 2027</div>
+        </div>
+        <p class="coursework"><strong>Relevant Coursework:</strong> Advanced Web Technologies, DevOps, Machine Learning, Operating Systems, Software Engineering, Mobile App Development, Information Security.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Leadership &amp; Community Involvement</h2>
+      <ul>
+        <li><strong>Founder, Programming Community (COMSATS University Islamabad):</strong> Lead a 1,000+ member peer-learning network organizing coding lectures, technical mentorship, and career webinars.</li>
+        <li><strong>Founder, Kaar e Falah Welfare Foundation:</strong> Direct 50+ active volunteers executing educational outreach, disaster relief, and community welfare initiatives.</li>
+        <li><strong>Community Affiliations:</strong> Microsoft Learn Student Ambassador &nbsp;|&nbsp; Member, AWS Cloud Club Pakistan &amp; Google Developer Student Clubs (GDSC).</li>
+      </ul>
+    </section>
+  </main>
+
+</body>
+</html>
